@@ -46,7 +46,7 @@ No external services. Everything runs on your machine.
 ## Quickstart
 
 ```bash
-git clone https://github.com/raahul4004/rag-from-scratch.git
+git clone https://github.com/vathira-netizen/RAG-from-scratch.git
 cd rag-from-scratch
 
 python3 -m venv .venv
